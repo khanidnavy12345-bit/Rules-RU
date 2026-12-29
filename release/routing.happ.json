@@ -56,8 +56,8 @@
     "geosite:kinopub",
     "geosite:openai",
     "geosite:tiktok",
-    "geosite:roblox",
-    "geosite:github"
+    "geosite:github",
+    "geosite:roblox"
   ],
   "proxyIp": [
     "geoip:telegram",
